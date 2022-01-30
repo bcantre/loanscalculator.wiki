@@ -38,3 +38,12 @@ http://localhost:<port>/loanscalc
 2. The UI should be loaded as shown below.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image4.png]]
+
+3. Input the required values needed for loans calculation. The application is capable of validating the inputs if there are any invalid values. (The calculation is based on the logic of the original JavaScript file of the related project provided in the Programming Task documentation.)
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image5.png]] [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image6.png]]
+
+4. Invalid input validation
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image7.png]] [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image8.png]]
+
