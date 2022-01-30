@@ -34,7 +34,7 @@ I have converted the loans calculator logic from the given github resource from 
 
 ### Testing the Web App
 1. Open a browser and type in the url: 
-http://localhost:<port>/loanscalc
+http://localhost:port/loanscalc
 2. The UI should be loaded as shown below.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image4.png]]
