@@ -19,6 +19,22 @@ I have converted the loans calculator logic from the given github resource from 
 
 ### Deploying and Running the Web App
 1. In Spring Tool Suite, click on the green play icon and select the runnable Spring Boot app LoanscalcApplication.
-[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image1.png|alt=octocat]]
 
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image1.png]]
 
+2. In case the application failed to start the embedded Tomcat due to port conflict (by default, this project uses port 8085), change the port in the configuration.
+3. Open application.properties in src/main/resources and change the port.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image2.png|alt=octocat]]
+
+4. Do step 1 again.
+5. Tomcat should be able to start on the port that you specified in step 3 if there are no conflicts.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image3.png|alt=octocat]]
+
+### Testing the Web App
+1. Open a browser and type in the url: 
+http://localhost:<port>/loanscalc
+2. The UI should be loaded as shown below.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image4.png]]
