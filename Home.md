@@ -121,7 +121,7 @@ Should display Maven version as follows:
 6. Run the following Maven command to download all the dependencies
 * This will also run all unit tests.
 
-'mvn clean package spring-boot:repackage'
+`mvn clean package spring-boot:repackage`
 
 * Ensure that the build is successful.
 
@@ -129,7 +129,7 @@ Should display Maven version as follows:
 
 7. Run the following java command to start the web application
 
-'java -jar target/loanscalc-0.0.1-SNAPSHOT.jar'
+`java -jar target/loanscalc-0.0.1-SNAPSHOT.jar`
 
 * Ensure that there is no port conflict. The project uses 8085 as default port. Please update application.properties to change the port.
 * Ensure that Tomcat has started properly.
