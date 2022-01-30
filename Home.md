@@ -17,7 +17,10 @@ I have converted the loans calculator logic from the given github resource from 
 3. Go to File > Import > Maven > Existing Maven Projects.
 4. Navigate to the folder location of the folder from step 1 to select the project to import.
 
-### Deploying and Running the Web App
+### Deploying and Running the Web App through Spring Tool Suite
+* For quick deployment through the command line (without using STS), please refer to the following section:
+
+
 1. In Spring Tool Suite, click on the green play icon and select the runnable Spring Boot app LoanscalcApplication.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image1.png]]
@@ -123,8 +126,10 @@ Should display Maven version as follows:
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy1.png]]
 
 7. Run the following java command to start the web application
-* Ensure that there is no port conflict. The project uses 8085 as default port. Please update application.properties to change the port.
+
 'java -jar target/loanscalc-0.0.1-SNAPSHOT.jar'
+
+* Ensure that there is no port conflict. The project uses 8085 as default port. Please update application.properties to change the port.
 * Ensure that Tomcat has started properly.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy4.png]]
