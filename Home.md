@@ -56,3 +56,7 @@ The LoansWebController is a "servlet" that accepts both GET and POST requests fr
 * The necessary errors are sent back as response attributes to the client.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image10.png]]
+
+* The WebController delegates the request to a Singleton service LoansService which creates a LoansProcessor via a Factory.
+* The concrete LoansProcessor instance (HouseLoansProcessor) calculates the amortization values.
+
