@@ -142,6 +142,6 @@ Should display Maven version as follows:
 9. Test the web app.
 
 ### Demo Recording
-Please refer to the following link for a video recording of the actual user testing.
+Please refer to the following link for a video recording of actual user testing.
 
 https://github.com/bcantre/loanscalculator/blob/main/demo/Demo.mp4
