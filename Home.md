@@ -55,4 +55,4 @@ The LoansWebController is a "servlet" that accepts both GET and POST requests fr
 * Validation is done through the Beans validation annotations.
 * The necessary errors are sent back as response attributes to the client.
 
-[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image9.png]]
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image10.png]]
