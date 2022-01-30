@@ -14,10 +14,10 @@ I have converted the loans calculator logic from the given github resource from 
 
 ### Environment Setup
 
-1. Download and unzip the zipped file resource from the link above.
+1. Download and unzip the file resource from the link above.
 2. Open Spring Tool Suite IDE.
 3. Go to File > Import > Maven > Existing Maven Projects.
-4. Navigate to the folder location of the folder from step 1 to select the project to import.
+4. Navigate to the folder location from step 1 to select the project to import.
 
 ### Deploying and Running the Web App through Spring Tool Suite
 * _For quick deployment through the command line (without STS), please refer to the following section:_ https://github.com/bcantre/loanscalculator/wiki#quick-deployment-through-the-command-line
