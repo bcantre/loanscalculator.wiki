@@ -70,18 +70,18 @@ In case a RESTController will be created in the future to calculate loans in add
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/highleveldiagram.png]]
 
-###JUnit Tests
+### JUnit Tests
 Unit test classes are available at src/test/java.
 To run the unit tests, open the particular Test class and right click > Run As > JUnit Test
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit1.png]]
 
-####Integration Tests
+#### Integration Tests
 IntegrationTest.java performs end to end testing of the web application in both GET and POST requests. The test may take a while to complete because it starts Tomcat to perform the test.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit2.png]]
 
-####Unit Tests
+#### Unit Tests
 Classes under package com.hoegh.loanscalc.unit are for unit tests.
 * HouseLoansProcessorTest.java
 * LoanOptionsDtoTest.java
@@ -90,3 +90,8 @@ Classes under package com.hoegh.loanscalc.unit are for unit tests.
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit3.png]]
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit4.png]]
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit5.png]]
+
+### Demo Recording
+Please refer to the followng link for a video recording of the actual user testing.
+
+https://github.com/bcantre/loanscalculator/blob/main/demo/Demo.mp4
