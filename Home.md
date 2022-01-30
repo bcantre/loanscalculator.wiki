@@ -1,4 +1,4 @@
-Welcome to the loanscalculator wiki!
+# Welcome to the loanscalculator wiki!
 
 Programming Task for Hoegh
 
@@ -6,6 +6,19 @@ This is a Loans Calculator Web Application that is built using Spring MVC with a
 
 For easier environment setup, please refer to the zipped project that you can import into a Spring Tool Suite IDE as a Maven Project. Please note that this project was built using Java 8.
 
+https://github.com/bcantre/loanscalculator/blob/main/loanscalc.zip
+
 I have converted the loans calculator logic from the given github resource from JavaScript into Java so I can use it as a Java business handler being invoked by a Spring managed service for reusability and extensibility. However, there are calculation discrepancies in output between the original code and this web app and I have yet to investigate the cause of the discrepancies.
+
+### Environment Setup
+
+1. Download and unzip the zipped file resource from the link above.
+2. Open Spring Tool Suite IDE.
+3. Go to File > Import > Maven > Existing Maven Projects.
+4. Navigate to the folder location of the folder from step 1.
+
+### Deploying and Running the Web App
+1. In Spring Tool Suite, click on the green play icon and select the runnable Spring Boot app LoanscalcApplication.
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image1.png|alt=octocat]]
 
 
