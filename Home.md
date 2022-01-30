@@ -77,21 +77,62 @@ To run the unit tests, open the particular Test class and right click > Run As >
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit1.png]]
 
 #### Integration Tests
-IntegrationTest.java performs end to end testing of the web application in both GET and POST requests. The test may take a while to complete because it starts Tomcat to perform the test.
+`IntegrationTest.java` performs end to end testing of the web application in both GET and POST requests. The test may take a while to complete because it starts Tomcat to perform the test.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit2.png]]
 
 #### Unit Tests
 Classes under package com.hoegh.loanscalc.unit are for unit tests.
-* HouseLoansProcessorTest.java
-* LoanOptionsDtoTest.java
-* SimpleLoansProcessorFactoryTest.java
+* `HouseLoansProcessorTest.java`
+* `LoanOptionsDtoTest.java`
+* `SimpleLoansProcessorFactoryTest.java`
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit3.png]]
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit4.png]]
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/junit5.png]]
 
+### Quick Deployment through the Command Line
+* This requires Maven and Java to be added in the environment variables.
+1. Download and extract the zipped source project from the following link:
+
+https://github.com/bcantre/loanscalculator/blob/main/loanscalc.zip
+
+2. Extract the zipped file to your local drive.
+3. Open a Windows command line and CD to the location of pom.xml file where you extracted the project.
+4. Verify that Maven is installed and configured in the path environment:
+
+`mvn -version`
+
+Should display Maven version as follows:
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy2.png]]
+
+5. Verify that Java is installed and configured in the path environment:
+
+`java -version`
+
+* Should display Java version as follows:
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy3.png]]
+
+6. Run the following Maven command to download all the dependencies
+* This will also run all unit tests.
+'mvn clean package spring-boot:repackage'
+* Ensure that the build is successful.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy1.png]]
+
+7. Run the following java command to start the web application
+* Ensure that there is no port conflict. The project uses 8085 as default port. Please update application.properties to change the port.
+'java -jar target/loanscalc-0.0.1-SNAPSHOT.jar'
+* Ensure that Tomcat has started properly.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy4.png]]
+
+8. Open a browser and navigate to http://localhost:port/loanscalc
+9. Test the web app.
+
 ### Demo Recording
-Please refer to the followng link for a video recording of the actual user testing.
+Please refer to the following link for a video recording of the actual user testing.
 
 https://github.com/bcantre/loanscalculator/blob/main/demo/Demo.mp4
