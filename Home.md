@@ -47,3 +47,12 @@ http://localhost:<port>/loanscalc
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image7.png]] [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image8.png]]
 
+### High Level Diagram
+This describes the relationships of the different components of the web application.
+The LoansWebController is a "servlet" that accepts both GET and POST requests from clients.
+* The GET request is to load the UI
+* The POST request is used to submit the loans data so that the controller can get the browser inputs which Spring automatically binds to our DTO object.
+* Validation is done through the Beans validation annotations.
+* The necessary errors are sent back as response attributes to the client.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/image9.png]]
