@@ -66,7 +66,7 @@ To accommodate future extensions such as new loan types, an abstract class Loans
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/classdiagram.png]]
 
-In case a RESTController will be created in the future to calculate loans in addition to a WebController, the LoansService can be autowired in that REST controller to delegate the request which any change in the LoansService and other dependent objects such as Processors and DTOs.
+In case a RESTController will be created in the future to calculate loans in addition to a WebController, the LoansService can be autowired in that REST controller to delegate the request which does not require any change in the LoansService and other dependent objects such as Processors and DTOs.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/highleveldiagram.png]]
 
