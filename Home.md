@@ -60,3 +60,13 @@ The LoansWebController is a "servlet" that accepts both GET and POST requests fr
 * The WebController delegates the request to a Singleton service LoansService which creates a LoansProcessor via a Factory.
 * The concrete LoansProcessor instance (HouseLoansProcessor) calculates the amortization values.
 
+### Extensibility
+
+To accommodate future extensions such as new loan types, an abstract class LoansProcessor provides common behaviors of loans calculations plus provide a template method that concrete processors are bind to use as part of the contract. The template method pattern was used to define the common steps in loans calculation.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/classdiagram.png]]
+
+### Reusability
+In case a RESTController will be created in the future to calculate loans in addition to a WebController, the LoansService can be autowired in that REST controller to delegate the request which any change in the LoansService and other dependent objects such as Processors and DTOs.
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/highleveldiagram.png]]
