@@ -120,7 +120,9 @@ Should display Maven version as follows:
 
 6. Run the following Maven command to download all the dependencies
 * This will also run all unit tests.
+
 'mvn clean package spring-boot:repackage'
+
 * Ensure that the build is successful.
 
 [[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/quickdeploy1.png]]
