@@ -1,8 +1,8 @@
-# Welcome to the loanscalculator wiki!
+# Welcome to the Loans Calculator wiki!
 
-Programming Task for Hoegh
+This is a programming task for Hoegh.
 
-This is a Loans Calculator Web Application that is built using Spring MVC with an embedded Apache Tomcat servlet container. The project uses Thymeleaf for server side templating of dynamic contents. The project uses Spring Boot for setup and deployment.
+This is a Loans Calculator Web Application that is built using Spring MVC with an embedded Apache Tomcat servlet container. The project uses Thymeleaf for server side templating of dynamic content. The project uses Spring Boot for setup and deployment.
 
 For easier environment setup, please refer to the zipped project that you can import into a Spring Tool Suite IDE as a Maven Project. Please note that this project was built using Java 8.
 
@@ -15,7 +15,7 @@ I have converted the loans calculator logic from the given github resource from 
 1. Download and unzip the zipped file resource from the link above.
 2. Open Spring Tool Suite IDE.
 3. Go to File > Import > Maven > Existing Maven Projects.
-4. Navigate to the folder location of the folder from step 1.
+4. Navigate to the folder location of the folder from step 1 to select the project to import.
 
 ### Deploying and Running the Web App
 1. In Spring Tool Suite, click on the green play icon and select the runnable Spring Boot app LoanscalcApplication.
