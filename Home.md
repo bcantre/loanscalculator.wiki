@@ -141,6 +141,25 @@ Should display Maven version as follows:
 8. Open a browser and navigate to http://localhost:port/loanscalc
 9. Test the web app.
 
+### Versioning
+Semantic versioning can be adapted when naming release versions.
+The version can be updated in file pom.xml under the `version` tag
+
+[[https://github.com/bcantre/loanscalculator/blob/main/wiki_images/versioning1.png]]
+
+From the above example, the application version is `0.0.1-SNAPSHOT`, where:
+* 0 is the major release version
+* 0 is the minor version
+* 1 is the revision version
+The word after '-' can denote the label that gives description to the current build. It can be
+* -SNAPSHOT which refers to a development build
+* -RC which refers to a release candidate build before the final release
+* -RELEASE which refers to an official production release
+
+When changing the version in pom.xml, please note that the deployment script through command line should refer to the version number. (From step 7 above) For example:
+
+`java -jar target/loanscalc-5.0.1-RELEASE.jar`
+
 ### Demo Recording
 Please refer to the following link for a video recording of actual user testing.
 
