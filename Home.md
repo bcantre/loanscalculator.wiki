@@ -151,6 +151,7 @@ From the above example, the application version is `0.0.1-SNAPSHOT`, where:
 * 0 is the major release version
 * 0 is the minor version
 * 1 is the revision version
+
 The word after '-' can denote the label that gives description to the current build. It can be
 * -SNAPSHOT which refers to a development build
 * -RC which refers to a release candidate build before the final release
